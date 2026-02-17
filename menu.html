@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KAPIS Fine Dining Menu - Explore our curated selection of modern Kapampangan dishes including starters, mains, and desserts.">
+    <title>Menu - KAPIS Fine Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="keywords" content="KAPIS Menu, Kapampangan Food, Fine Dining Menu, Filipino Cuisine, Angeles City Restaurant Menu">
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kapisfine.com/menu.html">
+    <meta property="og:title" content="Menu – KAPIS Fine Dining">
+    <meta property="og:description" content="Explore our curated selection of modern Kapampangan dishes — starters, mains, and desserts by Chef Aaron Antonio.">
+    <meta property="og:image" content="https://kapisfine.com/og-image.jpg">
+    <meta property="og:site_name" content="KAPIS Fine Dining">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Menu – KAPIS Fine Dining">
+    <meta name="twitter:description" content="Explore our curated selection of modern Kapampangan dishes — starters, mains, and desserts by Chef Aaron Antonio.">
+    <meta name="twitter:image" content="https://kapisfine.com/og-image.jpg">
+    <!-- Canonical -->
+    <link rel="canonical" href="https://kapisfine.com/menu.html">
+</head>
+<body>
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">KAPIS</span>
+                    <span class="logo-sub">FINE DINING</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="tasting.html" class="nav-link">Tasting Menu</a></li>
+                <li><a href="reservations.html" class="nav-link">Reservations</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="reservations.html" class="nav-cta">Reserve a Table</a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Hero -->
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <p class="section-tag">Curated with Passion</p>
+            <h1>Our <em>Menu</em></h1>
+            <p>Each dish tells a story of Pampanga's culinary heritage</p>
+        </div>
+    </section>
+
+    <!-- Menu Filter -->
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starters">Starters</button>
+                <button class="filter-btn" data-filter="mains">Mains</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+            </div>
+
+            <!-- Starters -->
+            <div class="menu-category">
+                <div class="category-header">
+                    <h2> <em>Starters</em></h2>
+                    <div class="category-line"></div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="starters">
+                        <div class="menu-item-img">
+                            <img src="https://images.esquiremag.ph/esquiremagph/images/2019/08/02/History-of-Kare-Kare-MAIN-IMAGE.jpg" alt="Kare-Kare Arancini" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Kare-Kare Arancini</h3>
+                                <span class="price">₱380</span>
+                            </div>
+                            <p>Crispy risotto balls with kare-kare filling, bagoong aioli, peanut reduction</p>
+                            <span class="menu-tag">Signature</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="starters">
+                        <div class="menu-item-img">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Authentic_Kapampangan_Sisig.jpg/1280px-Authentic_Kapampangan_Sisig.jpg" alt="Sisig Bruschetta" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Sisig Bruschetta</h3>
+                                <span class="price">₱280</span>
+                            </div>
+                            <p>Toasted sourdough, sizzling sisig, calamansi cream, chili flakes</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="starters">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&q=80&w=800" alt="Sinigang Consommé" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Sinigang Consommé</h3>
+                                <span class="price">₱320</span>
+                            </div>
+                            <p>Clarified sinigang broth, prawn gyoza, sampaloc foam, micro herbs</p>
+                            <span class="menu-tag">Chef's Pick</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mains -->
+            <div class="menu-category">
+                <div class="category-header">
+                    <h2><em>Mains</em></h2>
+                    <div class="category-line"></div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="mains">
+                        <div class="menu-item-img">
+                            <img src="https://images.yummy.ph/yummy/uploads/2023/12/lechonbellyrecipe-1.jpg" alt="Lechon Belly Confit" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Lechon Belly Confit</h3>
+                                <span class="price">₱980</span>
+                            </div>
+                            <p>Slow-roasted lechon belly, crispy skin, liver sauce reduction, pickled papaya</p>
+                            <span class="menu-tag">Bestseller</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="mains">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800" alt="Adobo Braised Short Rib" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Adobo Braised Short Rib</h3>
+                                <span class="price">₱1,200</span>
+                            </div>
+                            <p>72-hour adobo-braised prime short rib, garlic confit, bone marrow butter, truffle rice</p>
+                            <span class="menu-tag">Signature</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="mains">
+                        <div class="menu-item-img">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Laing%2C_Bicolano_dish.jpg" alt="Laing Risotto" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Laing Risotto</h3>
+                                <span class="price">₱750</span>
+                            </div>
+                            <p>Creamy arborio rice, taro leaves, coconut cream, crispy pork belly, chili oil</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="mains">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1608877907149-a206d75ba011?auto=format&fit=crop&q=80&w=800" alt="Crispy Pata Reimagined" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Crispy Pata Reimagined</h3>
+                                <span class="price">₱1,100</span>
+                            </div>
+                            <p>Sous-vide pork knuckle, crispy skin, apple slaw, vinegar gel, garlic chips</p>
+                            <span class="menu-tag">Chef's Pick</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-category">
+                <div class="category-header">
+                    <h2> <em>Desserts</em></h2>
+                    <div class="category-line"></div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="desserts">
+                        <div class="menu-item-img">
+                            <img src="https://cinnamonsnail.com/wp-content/uploads/2025/08/Bibingka-02-500x500.jpg" alt="Bibingka Crème Brûlée" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Bibingka Crème Brûlée</h3>
+                                <span class="price">₱380</span>
+                            </div>
+                            <p>Coconut-rice custard, caramelized sugar crust, kesong puti, salted egg sorbet</p>
+                            <span class="menu-tag">Signature</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="desserts">
+                        <div class="menu-item-img">
+                            <img src="data:image/jpeg;base64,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" alt="Halo-Halo Parfait" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Halo-Halo Parfait</h3>
+                                <span class="price">₱320</span>
+                            </div>
+                            <p>Layered tropical fruits, purple yam mousse, leche flan, macapuno, crushed ice</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="desserts">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGF2YSUyMGNha2V8ZW58MHx8MHx8fDA%3D" alt="Fallen Pinatubo Cake" class="menu-real-img" loading="lazy">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Fallen Pinatubo Cake</h3>
+                                <span class="price">₱420</span>
+                            </div>
+                            <p>Molten dark chocolate cake, ube ice cream, sesame tuile, gold leaf finish</p>
+                            <span class="menu-tag">Bestseller</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>KAPIS</h3>
+                <p>Modern Kapampangan Fine Dining</p>
+                <p>25 Sto. Rosario Street, Angeles City, Pampanga</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="tasting.html">Tasting Menu</a></li>
+                    <li><a href="reservations.html">Reservations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h4>Hours</h4>
+                <p>Tuesday – Sunday</p>
+                <p>Lunch: 11AM – 2PM</p>
+                <p>Dinner: 6PM – 10PM</p>
+                <p>Monday: Closed</p>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 KAPIS Fine Dining. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-sun icon-sun"></i>
+        <i class="fas fa-moon icon-moon"></i>
+    </button>
+
+    <!-- Floating Reserve Button -->
+    <a href="reservations.html" class="float-reserve">
+        <i class="fas fa-calendar-alt"></i>
+        Reserve a Table
+    </a>
+
+
+    <!-- Toast Container -->
+    <div class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

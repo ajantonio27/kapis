@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KAPIS Fine Dining Gallery - A visual journey through our culinary artistry and elegant dining spaces in Angeles City, Pampanga.">
+    <title>Gallery - KAPIS Fine Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="keywords" content="KAPIS Gallery, Fine Dining Photos, Kapampangan Food Photography, Angeles City Restaurant">
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kapisfine.com/gallery.html">
+    <meta property="og:title" content="Gallery – KAPIS Fine Dining">
+    <meta property="og:description" content="A visual journey through our culinary artistry, elegant dining spaces, and memorable events at KAPIS Fine Dining.">
+    <meta property="og:image" content="https://kapisfine.com/og-image.jpg">
+    <meta property="og:site_name" content="KAPIS Fine Dining">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gallery – KAPIS Fine Dining">
+    <meta name="twitter:description" content="A visual journey through our culinary artistry, elegant dining spaces, and memorable events at KAPIS Fine Dining.">
+    <meta name="twitter:image" content="https://kapisfine.com/og-image.jpg">
+    <!-- Canonical -->
+    <link rel="canonical" href="https://kapisfine.com/gallery.html">
+</head>
+<body>
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">KAPIS</span>
+                    <span class="logo-sub">FINE DINING</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="tasting.html" class="nav-link">Tasting Menu</a></li>
+                <li><a href="reservations.html" class="nav-link">Reservations</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="reservations.html" class="nav-cta">Reserve a Table</a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <p class="section-tag">Visual Journey</p>
+            <h1>Our <em>Gallery</em></h1>
+            <p>Where every plate is a canvas, every space a stage</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+
+            <!-- Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="dishes">Dishes</button>
+                <button class="filter-btn" data-filter="ambiance">Ambiance</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+
+                <!-- Dishes -->
+                <div class="gallery-item" data-category="dishes" data-title="Lechon Belly Confit" data-desc="Slow-roasted Pampanga lechon belly, crispy skin, liver sauce reduction">
+                    <div class="gallery-img gallery-img--tall">
+                        <img src="https://images.unsplash.com/photo-1625477811233-044633d10dd1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Lechon Belly Confit" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Lechon Belly Confit</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-title="The Main Dining Room" data-desc="Intimate 40-seat dining room bathed in warm candlelight">
+                    <div class="gallery-img gallery-img--wide">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80&w=1200" alt="The Main Dining Room" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>The Main Dining Room</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dishes" data-title="Adobo Braised Short Rib" data-desc="72-hour adobo-braised prime short rib, bone marrow butter, truffle rice">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800" alt="Adobo Braised Short Rib" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Adobo Braised Short Rib</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dishes" data-title="Kare-Kare Arancini" data-desc="Crispy risotto balls with kare-kare filling, bagoong aioli, peanut reduction">
+                    <div class="gallery-img">
+                        <img src="https://images.esquiremag.ph/esquiremagph/images/2019/08/02/History-of-Kare-Kare-MAIN-IMAGE.jpg" alt="Kare-Kare Arancini" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Kare-Kare Arancini</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events" data-title="Chef's Table Experience" data-desc="An exclusive 8-course tasting menu prepared personally by Chef Aaron Antonio">
+                    <div class="gallery-img gallery-img--tall">
+                        <img src="https://images.yummy.ph/yummy/uploads/2019/07/yummy-eats-pampanga-atching-lillian-borromeo-main-image-1.jpg" alt="Chef's Table Experience" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Chef's Table Experience</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-title="The Bar" data-desc="Curated cocktails and an award-winning wine selection">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1200" alt="The Bar" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>The Bar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dishes" data-title="Fallen Pinatubo Cake" data-desc="Molten dark chocolate cake, ube ice cream, sesame tuile, gold leaf finish">
+                    <div class="gallery-img gallery-img--wide">
+                        <img src="https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Fallen Pinatubo Cake" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Fallen Pinatubo Cake</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events" data-title="Live Jazz Evenings" data-desc="Every Friday and Saturday, live jazz fills our dining room">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&q=80&w=1200" alt="Live Jazz Evenings" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Live Jazz Evenings</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-title="Private Dining Room" data-desc="Exclusive space for intimate gatherings of up to 12 guests">
+                    <div class="gallery-img gallery-img--tall">
+                        <img src="https://images.unsplash.com/photo-1688683035224-28a2d702383a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8ZGluaW5nJTIwcm9vbSUyMHJlc3RhdXJhbnR8ZW58MHx8MHx8fDA%3D" alt="Private Dining Room" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Private Dining Room</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dishes" data-title="Bibingka Crème Brûlée" data-desc="Coconut-rice custard, caramelized sugar crust, salted egg sorbet">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=800" alt="Bibingka Crème Brûlée" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Bibingka Crème Brûlée</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events" data-title="Anniversary Dinner Setup" data-desc="Custom table arrangements for your most special occasions">
+                    <div class="gallery-img gallery-img--wide">
+                        <img src="https://images.unsplash.com/photo-1768725845575-e4767b85b151?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Anniversary Dinner Setup" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Anniversary Dinner Setup</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dishes" data-title="Sinigang Consommé" data-desc="Clarified sinigang broth, prawn gyoza, sampaloc foam, micro herbs">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&q=80&w=800" alt="Sinigang Consommé" class="gallery-real-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <i class="fas fa-expand-alt"></i>
+                                <span>Sinigang Consommé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <div class="lightbox-backdrop"></div>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+
+        <div class="lightbox-content">
+            <div class="lightbox-img-wrapper" id="lightboxImgWrapper">
+                <div class="lightbox-placeholder" id="lightboxPlaceholder">
+                    <i class="fas fa-utensils" id="lightboxIcon"></i>
+                </div>
+            </div>
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+                <span class="lightbox-counter" id="lightboxCounter"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>KAPIS</h3>
+                <p>Modern Kapampangan Fine Dining</p>
+                <p>25 Sto. Rosario Street, Angeles City, Pampanga</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="tasting.html">Tasting Menu</a></li>
+                    <li><a href="reservations.html">Reservations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h4>Hours</h4>
+                <p>Tuesday – Sunday</p>
+                <p>Lunch: 11AM – 2PM</p>
+                <p>Dinner: 6PM – 10PM</p>
+                <p>Monday: Closed</p>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 KAPIS Fine Dining. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-sun icon-sun"></i>
+        <i class="fas fa-moon icon-moon"></i>
+    </button>
+
+    <!-- Floating Reserve Button -->
+    <a href="reservations.html" class="float-reserve">
+        <i class="fas fa-calendar-alt"></i>
+        Reserve a Table
+    </a>
+
+
+    <!-- Toast Container -->
+    <div class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

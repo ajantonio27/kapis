@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve a table at KAPIS Fine Dining - Book your unforgettable Kapampangan dining experience in Angeles City, Pampanga.">
+    <title>Reservations - KAPIS Fine Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="keywords" content="KAPIS Reservation, Book Table Angeles City, Fine Dining Reservation Pampanga">
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kapisfine.com/reservations.html">
+    <meta property="og:title" content="Reservations – KAPIS Fine Dining">
+    <meta property="og:description" content="Reserve a table at KAPIS Fine Dining. Book your unforgettable Kapampangan dining experience in Angeles City.">
+    <meta property="og:image" content="https://kapisfine.com/og-image.jpg">
+    <meta property="og:site_name" content="KAPIS Fine Dining">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Reservations – KAPIS Fine Dining">
+    <meta name="twitter:description" content="Reserve a table at KAPIS Fine Dining. Book your unforgettable Kapampangan dining experience in Angeles City.">
+    <meta name="twitter:image" content="https://kapisfine.com/og-image.jpg">
+    <!-- Canonical -->
+    <link rel="canonical" href="https://kapisfine.com/reservations.html">
+</head>
+<body class="page-reservations">
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">KAPIS</span>
+                    <span class="logo-sub">FINE DINING</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="reservations.html" class="nav-link active">Reservations</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="reservations.html" class="nav-cta">Reserve a Table</a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <p class="section-tag">Join Us</p>
+            <h1>Make a <em>Reservation</em></h1>
+            <p>Secure your table for an unforgettable evening</p>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section class="reservation-section">
+        <div class="container">
+            <div class="reservation-grid">
+                <!-- Form -->
+                <div class="reservation-form-wrapper">
+                    <h2>Book Your <em>Table</em></h2>
+                    <p>Fill out the form below and we'll confirm your reservation within 24 hours.</p>
+                    
+                    <form class="reservation-form" id="reservationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="Juan" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="dela Cruz" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="juan@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+63 912 345 6789" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Preferred Date *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Preferred Time *</label>
+                                <select id="time" name="time" required>
+                                    <option value="" disabled selected>Select time</option>
+                                    <optgroup label="Lunch Service">
+                                        <option value="11:00">11:00 AM</option>
+                                        <option value="11:30">11:30 AM</option>
+                                        <option value="12:00">12:00 PM</option>
+                                        <option value="12:30">12:30 PM</option>
+                                        <option value="13:00">1:00 PM</option>
+                                        <option value="13:30">1:30 PM</option>
+                                    </optgroup>
+                                    <optgroup label="Dinner Service">
+                                        <option value="18:00">6:00 PM</option>
+                                        <option value="18:30">6:30 PM</option>
+                                        <option value="19:00">7:00 PM</option>
+                                        <option value="19:30">7:30 PM</option>
+                                        <option value="20:00">8:00 PM</option>
+                                        <option value="20:30">8:30 PM</option>
+                                        <option value="21:00">9:00 PM</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests">Number of Guests *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="" disabled selected>Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7+">7+ Guests (Private Dining)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="occasion">Special Occasion</label>
+                            <select id="occasion" name="occasion">
+                                <option value="">None</option>
+                                <option value="birthday">Birthday</option>
+                                <option value="anniversary">Anniversary</option>
+                                <option value="business">Business Dinner</option>
+                                <option value="proposal">Proposal</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="requests">Special Requests</label>
+                            <textarea id="requests" name="requests" rows="4" placeholder="Dietary restrictions, allergies, seating preferences..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-full">Confirm Reservation</button>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div class="success-message" id="successMessage">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Reservation Received!</h3>
+                        <p>Thank you! We'll confirm your booking within 24 hours via email.</p>
+                    </div>
+                </div>
+
+                <!-- Info Side -->
+                <div class="reservation-info">
+                    <div class="info-card-res">
+                        <i class="fas fa-clock"></i>
+                        <h3>Operating Hours</h3>
+                        <p>Tuesday – Sunday</p>
+                        <p>Lunch: 11:00 AM – 2:00 PM</p>
+                        <p>Dinner: 6:00 PM – 10:00 PM</p>
+                        <p class="closed">Monday: Closed</p>
+                    </div>
+                    <div class="info-card-res">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>25 Sto. Rosario Street</p>
+                        <p>Angeles City, Pampanga</p>
+                    </div>
+                    <div class="info-card-res">
+                        <i class="fas fa-phone"></i>
+                        <h3>Contact</h3>
+                        <p>+63 912 345 6789</p>
+                        <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e19384928493978095888e8f92a18a8091889287888f84cf828e8c">[email&#160;protected]</a></p>
+                    </div>
+                    <div class="info-card-res policy">
+                        <i class="fas fa-info-circle"></i>
+                        <h3>Reservation Policy</h3>
+                        <p>• Reservations confirmed within 24 hours</p>
+                        <p>• Please arrive 10 minutes early</p>
+                        <p>• Tables held for 15 minutes</p>
+                        <p>• Cancellation 24 hours in advance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>KAPIS</h3>
+                <p>Modern Kapampangan Fine Dining</p>
+                <p>25 Sto. Rosario Street, Angeles City, Pampanga</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="tasting.html">Tasting Menu</a></li>
+                    <li><a href="reservations.html">Reservations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h4>Hours</h4>
+                <p>Tuesday – Sunday</p>
+                <p>Lunch: 11AM – 2PM</p>
+                <p>Dinner: 6PM – 10PM</p>
+                <p>Monday: Closed</p>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 KAPIS Fine Dining. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-sun icon-sun"></i>
+        <i class="fas fa-moon icon-moon"></i>
+    </button>
+
+    <!-- Floating Reserve Button -->
+    <a href="reservations.html" class="float-reserve">
+        <i class="fas fa-calendar-alt"></i>
+        Reserve a Table
+    </a>
+
+    <!-- Toast Container -->
+    <div class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
